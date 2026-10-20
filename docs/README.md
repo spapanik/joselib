@@ -56,7 +56,7 @@ Signing (`JWS`), encryption (`JWE`), and key handling (`OctKey`,
 [licence_url]: https://joselib.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/joselib/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/joselib
-[readthedocs_badge]: https://readthedocs.org/projects/joselib/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/joselib/badge/?version=latest
 [readthedocs_url]: https://joselib.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/joselib
 [pypi_url]: https://pypi.org/project/joselib

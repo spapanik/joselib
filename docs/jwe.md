@@ -23,18 +23,18 @@ failed.
 
 Key management (`alg`):
 
-| Algorithm                  | Key type            |
-| -------------------------- | ------------------- |
-| dir                        | `OctKey` (CEK size) |
-| A128KW, A192KW, A256KW     | `OctKey` (16/24/32) |
-| RSA-OAEP, RSA-OAEP-256     | `RSAKey`            |
+| Algorithm              | Key type            |
+| ---------------------- | ------------------- |
+| dir                    | `OctKey` (CEK size) |
+| A128KW, A192KW, A256KW | `OctKey` (16/24/32) |
+| RSA-OAEP, RSA-OAEP-256 | `RSAKey`            |
 
 Content encryption (`enc`):
 
-| Algorithm                                    | CEK size     |
-| -------------------------------------------- | ------------ |
-| A128GCM, A192GCM, A256GCM                    | 16/24/32     |
-| A128CBC-HS256, A192CBC-HS384, A256CBC-HS512  | 32/48/64     |
+| Algorithm                                   | CEK size |
+| ------------------------------------------- | -------- |
+| A128GCM, A192GCM, A256GCM                   | 16/24/32 |
+| A128CBC-HS256, A192CBC-HS384, A256CBC-HS512 | 32/48/64 |
 
 `RSA1_5` is deliberately not implemented (padding-oracle attacks), and
 neither is the `zip` header: compressing plaintext before encryption

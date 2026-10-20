@@ -1,0 +1,19 @@
+site:
+  name: joselib
+content:
+  include:
+    - src: ../LICENSE.md
+      as: LICENSE.md
+  nav:
+    - Home: README.md
+    - Installation: installation.md
+    - jwe: jwe.md
+    - jwk: jwk.md
+    - jws: jws.md
+    - jwt: jwt.md
+    - About:
+        - Changelog: CHANGELOG.md
+        - License: LICENSE.md
+        - Code of Conduct: CODE_OF_CONDUCT.md
+repo:
+  url: https://github.com/spapanik/joselib
